@@ -3,7 +3,7 @@
 
 Email Me 👉 ✉️ **yashrajbhar41@gmail.com** For Project or Anything Else. 😊😊
 
-- 🔭 **I’m currently working on:** Project Portfolio
+- 🔭 **I’m currently working on:** Project Obsidian
 - 🌱 **I’m currently learning:** React
 - 🤔 **I’m looking for help with:** Crewmates
 - 📫 **How to reach me:** 9020703989 || yashrajbhar41@gmail.com
